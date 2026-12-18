@@ -1,0 +1,17 @@
+Bearing wear: High vibration above 6 mm/s usually indicates bearing wear. Inspect and replace the motor bearing, and check lubrication.
+
+Overheating: Temperature above 85 C can be caused by a blocked cooling fan, low lubricant or overload. Clean the fan and check the coolant level.
+
+Maintenance interval: Machines not serviced for more than 180 days should be inspected. Check belts, filters and bearings during every inspection.
+
+Hydraulic system: Replace hydraulic filters every 6 months. Low pressure usually means a clogged filter or a leak.
+Reordering policy: Order a spare part when predicted demand exceeds current stock. Order the shortfall quantity. Parts with a supplier lead time above 14 days are urgent and should be ordered first.
+Overstock policy: A part is overstocked when current stock is more than 2.5 times predicted demand. Do not reorder overstocked parts. Excess stock ties up money and storage space.
+
+Criticality policy: Spare parts for high-criticality machines with high failure risk should be ordered first, because their failure stops production.
+Stock-out alert: Days of cover is current stock divided by daily predicted demand. If days of cover is shorter than the supplier lead time, the part will run out before a new order can arrive and must be ordered immediately.
+
+Work order policy: Machines with two or more breakdowns need a root-cause inspection. Open work orders should be closed before scheduling new preventive maintenance.
+Stock-out alert: Days of cover is current stock divided by daily predicted demand. If days of cover is shorter than the supplier lead time, the part will run out before a new order can arrive and must be ordered immediately.
+
+Work order policy: Machines with two or more breakdowns need a root-cause inspection. Open work orders should be closed before scheduling new preventive maintenance.

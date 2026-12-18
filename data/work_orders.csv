@@ -1,0 +1,187 @@
+wo_id,machine_id,type,days_ago,date,downtime_hours,description,status
+WO-5000,M-147,Preventive,1,2026-12-13,4,Routine inspection and lubrication,Open
+WO-5001,M-142,Corrective,3,2026-12-11,8,Part replaced after fault found,Open
+WO-5002,M-144,Breakdown,4,2026-12-10,8,"Unplanned stoppage, emergency repair",Open
+WO-5003,M-135,Corrective,5,2026-12-09,3,Part replaced after fault found,Open
+WO-5004,M-104,Preventive,5,2026-12-09,1,Routine inspection and lubrication,Open
+WO-5005,M-106,Corrective,5,2026-12-09,7,Part replaced after fault found,Open
+WO-5006,M-113,Breakdown,5,2026-12-09,12,"Unplanned stoppage, emergency repair",Open
+WO-5007,M-108,Breakdown,5,2026-12-09,20,"Unplanned stoppage, emergency repair",Open
+WO-5008,M-105,Breakdown,6,2026-12-08,30,"Unplanned stoppage, emergency repair",Open
+WO-5009,M-112,Corrective,7,2026-12-07,5,Part replaced after fault found,Open
+WO-5010,M-131,Corrective,7,2026-12-07,2,Part replaced after fault found,Open
+WO-5011,M-130,Breakdown,8,2026-12-06,43,"Unplanned stoppage, emergency repair",Closed
+WO-5012,M-111,Breakdown,8,2026-12-06,21,"Unplanned stoppage, emergency repair",Closed
+WO-5013,M-124,Breakdown,10,2026-12-04,47,"Unplanned stoppage, emergency repair",Closed
+WO-5014,M-140,Preventive,11,2026-12-03,4,Routine inspection and lubrication,Closed
+WO-5015,M-134,Breakdown,11,2026-12-03,7,"Unplanned stoppage, emergency repair",Closed
+WO-5016,M-136,Breakdown,11,2026-12-03,12,"Unplanned stoppage, emergency repair",Closed
+WO-5017,M-149,Corrective,12,2026-12-02,10,Part replaced after fault found,Closed
+WO-5018,M-120,Breakdown,12,2026-12-02,20,"Unplanned stoppage, emergency repair",Closed
+WO-5019,M-119,Breakdown,12,2026-12-02,15,"Unplanned stoppage, emergency repair",Closed
+WO-5020,M-120,Preventive,14,2026-11-30,1,Routine inspection and lubrication,Closed
+WO-5021,M-117,Breakdown,15,2026-11-29,30,"Unplanned stoppage, emergency repair",Closed
+WO-5022,M-113,Preventive,17,2026-11-27,3,Routine inspection and lubrication,Closed
+WO-5023,M-106,Breakdown,18,2026-11-26,7,"Unplanned stoppage, emergency repair",Closed
+WO-5024,M-110,Breakdown,18,2026-11-26,32,"Unplanned stoppage, emergency repair",Closed
+WO-5025,M-148,Breakdown,20,2026-11-24,32,"Unplanned stoppage, emergency repair",Closed
+WO-5026,M-141,Breakdown,20,2026-11-24,23,"Unplanned stoppage, emergency repair",Closed
+WO-5027,M-143,Breakdown,22,2026-11-22,31,"Unplanned stoppage, emergency repair",Closed
+WO-5028,M-138,Breakdown,25,2026-11-19,7,"Unplanned stoppage, emergency repair",Closed
+WO-5029,M-123,Preventive,26,2026-11-18,4,Routine inspection and lubrication,Closed
+WO-5030,M-140,Corrective,26,2026-11-18,6,Part replaced after fault found,Closed
+WO-5031,M-139,Breakdown,30,2026-11-14,24,"Unplanned stoppage, emergency repair",Closed
+WO-5032,M-123,Corrective,31,2026-11-13,9,Part replaced after fault found,Closed
+WO-5033,M-115,Breakdown,35,2026-11-09,15,"Unplanned stoppage, emergency repair",Closed
+WO-5034,M-117,Corrective,36,2026-11-08,8,Part replaced after fault found,Closed
+WO-5035,M-132,Preventive,39,2026-11-05,3,Routine inspection and lubrication,Closed
+WO-5036,M-116,Breakdown,39,2026-11-05,6,"Unplanned stoppage, emergency repair",Closed
+WO-5037,M-114,Breakdown,42,2026-11-02,12,"Unplanned stoppage, emergency repair",Closed
+WO-5038,M-125,Breakdown,43,2026-11-01,33,"Unplanned stoppage, emergency repair",Closed
+WO-5039,M-147,Breakdown,43,2026-11-01,21,"Unplanned stoppage, emergency repair",Closed
+WO-5040,M-142,Breakdown,43,2026-11-01,45,"Unplanned stoppage, emergency repair",Closed
+WO-5041,M-147,Preventive,45,2026-10-30,1,Routine inspection and lubrication,Closed
+WO-5042,M-101,Breakdown,45,2026-10-30,33,"Unplanned stoppage, emergency repair",Closed
+WO-5043,M-146,Corrective,46,2026-10-29,6,Part replaced after fault found,Closed
+WO-5044,M-129,Breakdown,47,2026-10-28,7,"Unplanned stoppage, emergency repair",Closed
+WO-5045,M-128,Breakdown,47,2026-10-28,7,"Unplanned stoppage, emergency repair",Closed
+WO-5046,M-104,Breakdown,48,2026-10-27,32,"Unplanned stoppage, emergency repair",Closed
+WO-5047,M-109,Breakdown,48,2026-10-27,23,"Unplanned stoppage, emergency repair",Closed
+WO-5048,M-139,Breakdown,49,2026-10-26,20,"Unplanned stoppage, emergency repair",Closed
+WO-5049,M-119,Breakdown,51,2026-10-24,15,"Unplanned stoppage, emergency repair",Closed
+WO-5050,M-149,Breakdown,52,2026-10-23,21,"Unplanned stoppage, emergency repair",Closed
+WO-5051,M-102,Breakdown,52,2026-10-23,11,"Unplanned stoppage, emergency repair",Closed
+WO-5052,M-144,Breakdown,53,2026-10-22,30,"Unplanned stoppage, emergency repair",Closed
+WO-5053,M-120,Breakdown,53,2026-10-22,33,"Unplanned stoppage, emergency repair",Closed
+WO-5054,M-118,Corrective,54,2026-10-21,2,Part replaced after fault found,Closed
+WO-5055,M-100,Breakdown,55,2026-10-20,6,"Unplanned stoppage, emergency repair",Closed
+WO-5056,M-111,Breakdown,55,2026-10-20,27,"Unplanned stoppage, emergency repair",Closed
+WO-5057,M-135,Breakdown,56,2026-10-19,23,"Unplanned stoppage, emergency repair",Closed
+WO-5058,M-103,Breakdown,56,2026-10-19,46,"Unplanned stoppage, emergency repair",Closed
+WO-5059,M-122,Breakdown,59,2026-10-16,30,"Unplanned stoppage, emergency repair",Closed
+WO-5060,M-114,Preventive,59,2026-10-16,4,Routine inspection and lubrication,Closed
+WO-5061,M-147,Breakdown,63,2026-10-12,45,"Unplanned stoppage, emergency repair",Closed
+WO-5062,M-139,Preventive,68,2026-10-07,2,Routine inspection and lubrication,Closed
+WO-5063,M-128,Preventive,70,2026-10-05,4,Routine inspection and lubrication,Closed
+WO-5064,M-104,Preventive,71,2026-10-04,2,Routine inspection and lubrication,Closed
+WO-5065,M-132,Preventive,72,2026-10-03,1,Routine inspection and lubrication,Closed
+WO-5066,M-113,Preventive,74,2026-10-01,1,Routine inspection and lubrication,Closed
+WO-5067,M-105,Corrective,75,2026-09-30,8,Part replaced after fault found,Closed
+WO-5068,M-140,Preventive,76,2026-09-29,3,Routine inspection and lubrication,Closed
+WO-5069,M-113,Preventive,77,2026-09-28,3,Routine inspection and lubrication,Closed
+WO-5070,M-102,Preventive,77,2026-09-28,1,Routine inspection and lubrication,Closed
+WO-5071,M-124,Corrective,82,2026-09-23,4,Part replaced after fault found,Closed
+WO-5072,M-113,Corrective,83,2026-09-22,4,Part replaced after fault found,Closed
+WO-5073,M-142,Breakdown,84,2026-09-21,6,"Unplanned stoppage, emergency repair",Closed
+WO-5074,M-108,Preventive,93,2026-09-12,4,Routine inspection and lubrication,Closed
+WO-5075,M-119,Corrective,94,2026-09-11,3,Part replaced after fault found,Closed
+WO-5076,M-113,Preventive,94,2026-09-11,1,Routine inspection and lubrication,Closed
+WO-5077,M-101,Preventive,95,2026-09-10,2,Routine inspection and lubrication,Closed
+WO-5078,M-125,Preventive,103,2026-09-02,2,Routine inspection and lubrication,Closed
+WO-5079,M-144,Breakdown,106,2026-08-30,19,"Unplanned stoppage, emergency repair",Closed
+WO-5080,M-133,Preventive,106,2026-08-30,4,Routine inspection and lubrication,Closed
+WO-5081,M-119,Corrective,106,2026-08-30,10,Part replaced after fault found,Closed
+WO-5082,M-104,Preventive,108,2026-08-28,3,Routine inspection and lubrication,Closed
+WO-5083,M-114,Corrective,111,2026-08-25,6,Part replaced after fault found,Closed
+WO-5084,M-109,Corrective,111,2026-08-25,4,Part replaced after fault found,Closed
+WO-5085,M-126,Preventive,112,2026-08-24,3,Routine inspection and lubrication,Closed
+WO-5086,M-118,Breakdown,113,2026-08-23,45,"Unplanned stoppage, emergency repair",Closed
+WO-5087,M-105,Preventive,117,2026-08-19,1,Routine inspection and lubrication,Closed
+WO-5088,M-109,Breakdown,117,2026-08-19,30,"Unplanned stoppage, emergency repair",Closed
+WO-5089,M-100,Preventive,118,2026-08-18,2,Routine inspection and lubrication,Closed
+WO-5090,M-108,Preventive,118,2026-08-18,4,Routine inspection and lubrication,Closed
+WO-5091,M-141,Corrective,121,2026-08-15,9,Part replaced after fault found,Closed
+WO-5092,M-107,Preventive,124,2026-08-12,1,Routine inspection and lubrication,Closed
+WO-5093,M-134,Corrective,127,2026-08-09,4,Part replaced after fault found,Closed
+WO-5094,M-119,Breakdown,136,2026-07-31,17,"Unplanned stoppage, emergency repair",Closed
+WO-5095,M-104,Corrective,137,2026-07-30,5,Part replaced after fault found,Closed
+WO-5096,M-107,Preventive,138,2026-07-29,1,Routine inspection and lubrication,Closed
+WO-5097,M-101,Corrective,140,2026-07-27,10,Part replaced after fault found,Closed
+WO-5098,M-123,Corrective,141,2026-07-26,4,Part replaced after fault found,Closed
+WO-5099,M-146,Corrective,143,2026-07-24,5,Part replaced after fault found,Closed
+WO-5100,M-104,Corrective,149,2026-07-18,8,Part replaced after fault found,Closed
+WO-5101,M-115,Corrective,150,2026-07-17,9,Part replaced after fault found,Closed
+WO-5102,M-124,Corrective,154,2026-07-13,4,Part replaced after fault found,Closed
+WO-5103,M-131,Preventive,155,2026-07-12,2,Routine inspection and lubrication,Closed
+WO-5104,M-104,Breakdown,157,2026-07-10,9,"Unplanned stoppage, emergency repair",Closed
+WO-5105,M-103,Preventive,159,2026-07-08,3,Routine inspection and lubrication,Closed
+WO-5106,M-115,Preventive,161,2026-07-06,3,Routine inspection and lubrication,Closed
+WO-5107,M-148,Corrective,161,2026-07-06,9,Part replaced after fault found,Closed
+WO-5108,M-131,Breakdown,166,2026-07-01,10,"Unplanned stoppage, emergency repair",Closed
+WO-5109,M-111,Preventive,167,2026-06-30,2,Routine inspection and lubrication,Closed
+WO-5110,M-134,Preventive,170,2026-06-27,3,Routine inspection and lubrication,Closed
+WO-5111,M-137,Preventive,171,2026-06-26,4,Routine inspection and lubrication,Closed
+WO-5112,M-137,Breakdown,173,2026-06-24,21,"Unplanned stoppage, emergency repair",Closed
+WO-5113,M-110,Breakdown,173,2026-06-24,34,"Unplanned stoppage, emergency repair",Closed
+WO-5114,M-123,Corrective,182,2026-06-15,5,Part replaced after fault found,Closed
+WO-5115,M-139,Preventive,189,2026-06-08,3,Routine inspection and lubrication,Closed
+WO-5116,M-109,Corrective,189,2026-06-08,7,Part replaced after fault found,Closed
+WO-5117,M-134,Breakdown,192,2026-06-05,25,"Unplanned stoppage, emergency repair",Closed
+WO-5118,M-139,Breakdown,195,2026-06-02,13,"Unplanned stoppage, emergency repair",Closed
+WO-5119,M-115,Corrective,199,2026-05-29,6,Part replaced after fault found,Closed
+WO-5120,M-119,Preventive,200,2026-05-28,4,Routine inspection and lubrication,Closed
+WO-5121,M-145,Breakdown,200,2026-05-28,40,"Unplanned stoppage, emergency repair",Closed
+WO-5122,M-121,Corrective,203,2026-05-25,3,Part replaced after fault found,Closed
+WO-5123,M-137,Preventive,207,2026-05-21,4,Routine inspection and lubrication,Closed
+WO-5124,M-109,Breakdown,209,2026-05-19,19,"Unplanned stoppage, emergency repair",Closed
+WO-5125,M-136,Preventive,213,2026-05-15,1,Routine inspection and lubrication,Closed
+WO-5126,M-117,Corrective,217,2026-05-11,7,Part replaced after fault found,Closed
+WO-5127,M-147,Corrective,222,2026-05-06,2,Part replaced after fault found,Closed
+WO-5128,M-116,Corrective,230,2026-04-28,3,Part replaced after fault found,Closed
+WO-5129,M-126,Corrective,235,2026-04-23,10,Part replaced after fault found,Closed
+WO-5130,M-116,Preventive,238,2026-04-20,4,Routine inspection and lubrication,Closed
+WO-5131,M-119,Corrective,242,2026-04-16,7,Part replaced after fault found,Closed
+WO-5132,M-144,Corrective,242,2026-04-16,8,Part replaced after fault found,Closed
+WO-5133,M-105,Preventive,244,2026-04-14,2,Routine inspection and lubrication,Closed
+WO-5134,M-139,Preventive,251,2026-04-07,4,Routine inspection and lubrication,Closed
+WO-5135,M-119,Corrective,256,2026-04-02,5,Part replaced after fault found,Closed
+WO-5136,M-103,Preventive,262,2026-03-27,1,Routine inspection and lubrication,Closed
+WO-5137,M-111,Corrective,265,2026-03-24,4,Part replaced after fault found,Closed
+WO-5138,M-137,Preventive,269,2026-03-20,2,Routine inspection and lubrication,Closed
+WO-5139,M-135,Corrective,270,2026-03-19,9,Part replaced after fault found,Closed
+WO-5140,M-145,Breakdown,270,2026-03-19,26,"Unplanned stoppage, emergency repair",Closed
+WO-5141,M-138,Corrective,271,2026-03-18,5,Part replaced after fault found,Closed
+WO-5142,M-107,Preventive,276,2026-03-13,2,Routine inspection and lubrication,Closed
+WO-5143,M-118,Breakdown,279,2026-03-10,26,"Unplanned stoppage, emergency repair",Closed
+WO-5144,M-144,Preventive,280,2026-03-09,3,Routine inspection and lubrication,Closed
+WO-5145,M-111,Preventive,283,2026-03-06,4,Routine inspection and lubrication,Closed
+WO-5146,M-101,Breakdown,284,2026-03-05,15,"Unplanned stoppage, emergency repair",Closed
+WO-5147,M-141,Preventive,292,2026-02-25,3,Routine inspection and lubrication,Closed
+WO-5148,M-125,Preventive,296,2026-02-21,1,Routine inspection and lubrication,Closed
+WO-5149,M-100,Breakdown,298,2026-02-19,9,"Unplanned stoppage, emergency repair",Closed
+WO-5150,M-125,Preventive,299,2026-02-18,4,Routine inspection and lubrication,Closed
+WO-5151,M-139,Breakdown,302,2026-02-15,8,"Unplanned stoppage, emergency repair",Closed
+WO-5152,M-145,Preventive,302,2026-02-15,3,Routine inspection and lubrication,Closed
+WO-5153,M-113,Preventive,306,2026-02-11,2,Routine inspection and lubrication,Closed
+WO-5154,M-130,Breakdown,309,2026-02-08,13,"Unplanned stoppage, emergency repair",Closed
+WO-5155,M-119,Corrective,312,2026-02-05,3,Part replaced after fault found,Closed
+WO-5156,M-133,Corrective,314,2026-02-03,10,Part replaced after fault found,Closed
+WO-5157,M-132,Corrective,314,2026-02-03,3,Part replaced after fault found,Closed
+WO-5158,M-121,Breakdown,316,2026-02-01,23,"Unplanned stoppage, emergency repair",Closed
+WO-5159,M-134,Preventive,317,2026-01-31,1,Routine inspection and lubrication,Closed
+WO-5160,M-149,Corrective,318,2026-01-30,7,Part replaced after fault found,Closed
+WO-5161,M-116,Breakdown,322,2026-01-26,7,"Unplanned stoppage, emergency repair",Closed
+WO-5162,M-136,Preventive,325,2026-01-23,1,Routine inspection and lubrication,Closed
+WO-5163,M-136,Corrective,327,2026-01-21,3,Part replaced after fault found,Closed
+WO-5164,M-127,Preventive,331,2026-01-17,1,Routine inspection and lubrication,Closed
+WO-5165,M-124,Corrective,335,2026-01-13,9,Part replaced after fault found,Closed
+WO-5166,M-131,Preventive,335,2026-01-13,2,Routine inspection and lubrication,Closed
+WO-5167,M-103,Preventive,345,2026-01-03,1,Routine inspection and lubrication,Closed
+WO-5168,M-111,Preventive,347,2026-01-01,2,Routine inspection and lubrication,Closed
+WO-5169,M-140,Preventive,348,2025-12-31,3,Routine inspection and lubrication,Closed
+WO-5170,M-129,Preventive,349,2025-12-30,4,Routine inspection and lubrication,Closed
+WO-5171,M-135,Preventive,353,2025-12-26,2,Routine inspection and lubrication,Closed
+WO-5172,M-121,Breakdown,356,2025-12-23,37,"Unplanned stoppage, emergency repair",Closed
+WO-5173,M-124,Corrective,357,2025-12-22,9,Part replaced after fault found,Closed
+WO-5174,M-103,Corrective,365,2025-12-14,9,Part replaced after fault found,Closed
+WO-5175,M-110,Corrective,365,2025-12-14,7,Part replaced after fault found,Closed
+WO-5176,M-125,Preventive,369,2025-12-10,2,Routine inspection and lubrication,Closed
+WO-5177,M-127,Preventive,373,2025-12-06,3,Routine inspection and lubrication,Closed
+WO-5178,M-104,Breakdown,374,2025-12-05,41,"Unplanned stoppage, emergency repair",Closed
+WO-5179,M-149,Breakdown,377,2025-12-02,37,"Unplanned stoppage, emergency repair",Closed
+WO-5180,M-135,Preventive,380,2025-11-29,2,Routine inspection and lubrication,Closed
+WO-5181,M-128,Corrective,380,2025-11-29,10,Part replaced after fault found,Closed
+WO-5182,M-114,Preventive,388,2025-11-21,2,Routine inspection and lubrication,Closed
+WO-5183,M-130,Corrective,389,2025-11-20,8,Part replaced after fault found,Closed
+WO-5184,M-131,Corrective,392,2025-11-17,4,Part replaced after fault found,Closed
+WO-5185,M-127,Corrective,392,2025-11-17,2,Part replaced after fault found,Closed
